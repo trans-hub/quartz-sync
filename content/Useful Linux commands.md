@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-01T07:58:57.338Z
-modified: 2026-11-23T13:54:01.313Z
-published: 2026-11-23T13:54:01.313Z
+modified: 2026-12-07T04:18:42.935Z
+published: 2026-12-07T04:18:42.935Z
 tags:
   - linux
 ---
@@ -34,3 +34,28 @@ nc -vz <ip> <port>
 ```
 
 -v verbose，-z检查完结束，不干别的了
+
+## Vi
+
+```bash
+/word
+```
+
+Search forward
+
+```bash
+?word
+```
+
+Search backward
+
+- `n` — jump to the **next match** (same search direction).
+- `N` — jump to the **previous match** (reverse direction).
+
+## Misc
+
+```bash
+clear
+```
+
+Cleanup window
