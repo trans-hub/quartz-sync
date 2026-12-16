@@ -1,13 +1,17 @@
 ---
 publish: true
 created: 2026-10-06T16:15:10.153Z
-modified: 2026-09-15T09:49:56.393Z
-published: 2026-09-15T09:49:56.393Z
+modified: 2026-12-16T05:05:05.067Z
+published: 2026-12-16T05:05:05.067Z
 tags:
   - sing-box
   - nslookup
   - networking
 ---
+
+## Update
+
+解决方案：在设置里面使用私人DNS，例如腾讯的dot.hub，即可解决
 
 ## 问题的起源
 
