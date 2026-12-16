@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-06T16:15:10.153Z
-modified: 2026-12-16T05:05:05.067Z
-published: 2026-12-16T05:05:05.067Z
+modified: 2026-12-16T06:56:10.258Z
+published: 2026-12-16T06:56:10.258Z
 tags:
   - sing-box
   - nslookup
@@ -11,7 +11,7 @@ tags:
 
 ## Update
 
-解决方案：在设置里面使用私人DNS，例如腾讯的dot.hub，即可解决
+临时解决方案：接入微信singbox的ipv4 TUN，然后路由直连
 
 ## 问题的起源
 
