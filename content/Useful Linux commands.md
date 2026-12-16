@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-01T07:58:57.338Z
-modified: 2026-12-07T04:18:42.935Z
-published: 2026-12-07T04:18:42.935Z
+modified: 2026-12-16T13:12:25.966Z
+published: 2026-12-16T13:12:25.966Z
 tags:
   - linux
 ---
@@ -16,6 +16,11 @@ grep -n "keyword" -A -B -C
 ```
 
 `-n` 显示匹配行行号；`-A` 匹配行之后 N 行；`-B` 匹配行之前 N 行；`-C` 前后各 N 行。
+`-i` 不区分大小写
+`-E`正则
+`-r` recursive
+
+可以直接搜索文件，不一点要after pipeline
 
 ### sed 按行提取内容
 
