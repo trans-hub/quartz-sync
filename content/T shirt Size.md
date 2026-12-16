@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-12T17:28:45.783Z
-modified: 2026-12-12T17:31:51.553Z
-published: 2026-12-12T17:31:51.553Z
+modified: 2026-12-16T13:13:16.955Z
+published: 2026-12-16T13:13:16.955Z
 tags:
   - shopping
   - clothing
